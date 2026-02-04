@@ -1,6 +1,7 @@
 # MedBridge - Healthcare Doctor-Patient Translation Platform
 
 A real-time translation web application that bridges communication between healthcare providers and patients who speak different languages.
+Deployed at - https://healthcare-doctor-patient-translati-delta.vercel.app/
 
 ## 🎮 Current Status: Demo Mode
 
