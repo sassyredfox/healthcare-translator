@@ -1,0 +1,29 @@
+{
+  "name": "healthcare-translator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Healthcare Doctor-Patient Translation Web Application",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "healthcare",
+    "translation",
+    "medical",
+    "ai",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
